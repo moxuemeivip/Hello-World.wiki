@@ -2,4 +2,4 @@ Welcome to the Hello-World wiki!
 
 # This is my first test repository
 
-[Markdown](ituring.com.cn/article/775)
+[Markdown](http://www.ituring.com.cn/article/775)
